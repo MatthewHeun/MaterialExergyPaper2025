@@ -163,8 +163,7 @@ $^{4}$ \quad MARETEC--Marine, Environment and Technology Center, LARSyS, Institu
 
 % Abstract (Do not insert blank lines, i.e. \\)
 \abstract{A single paragraph of about 200 words maximum. For research articles, abstracts should give a pertinent overview of the work. We strongly encourage authors to use the following style of structured abstracts, but without headings: (1) Background: place the question addressed in a broad context and highlight the purpose of the study; (2) Methods: describe briefly the main methods or treatments applied; (3) Results: summarize the article's main findings; (4) Conclusions: indicate the main conclusions or interpretations. The abstract should be an objective representation of the article, it must not contain results which are not presented and substantiated in the main text and should not exaggerate the main conclusions.}
-%%%%%
-Energy and material conversion chains for products with process-level details are unified through exergy analysis
+\abstract{draft: Energy and material conversion chains for products with process-level details are unified through exergy analysis
 to determine societal level exergy flows and irreversibilities.
 To enhance material exergy calculations, this paper displays
 the chemical, physical, concentration, and comminution values
@@ -177,7 +176,7 @@ The methods for creating process-level detailed conversion chains at a societal 
 and the combined energy and material exergy values
 are helpful for finding areas of material or energy waste,
 accurately calculating every component of material exergy,
-and the future creation of material exergy databases.
+and the future creation of material exergy databases.}
 %%%%%%
 
 % Keywords
